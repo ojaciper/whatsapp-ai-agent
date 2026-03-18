@@ -72,15 +72,15 @@ export default function ConversationList({
   )
 
   return (
-    <div className="flex flex-col h-full bg-dark-surface border-r border-dark-border">
+    <div className="flex flex-col h-full bg-slate-900 border-r border-slate-800">
       {/* Search bar */}
-      <div className="p-4 border-b border-dark-border">
+      <div className="p-4 border-b border-slate-800">
         <input
           type="text"
           placeholder="Search by phone..."
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
-          className="w-full px-4 py-2 bg-dark-bg border border-dark-border rounded text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
+          className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
         />
       </div>
 
@@ -95,7 +95,7 @@ export default function ConversationList({
             <button
               key={conv.id}
               onClick={() => onSelectConversation(conv.id, conv.phone_number)}
-              className={`w-full p-4 border-b border-dark-border text-left transition hover:bg-dark-bg/50 ${
+              className={`w-full p-4 border-b border-slate-800 text-left transition hover:bg-slate-950/50 ${
                 selectedConversationId === conv.id ? 'bg-blue-600/20 border-b border-blue-500' : ''
               }`}
             >

@@ -79,16 +79,16 @@ export default function ChatThread({ conversationId, phoneNumber }: ChatThreadPr
 
   if (!conversationId) {
     return (
-      <div className="flex items-center justify-center h-full bg-dark-bg">
+      <div className="flex items-center justify-center h-full bg-slate-950">
         <p className="text-gray-400">Select a conversation to view messages</p>
       </div>
     )
   }
 
   return (
-    <div className="flex flex-col h-full bg-dark-bg">
+    <div className="flex flex-col h-full bg-slate-950">
       {/* Header */}
-      <div className="bg-dark-surface border-b border-dark-border p-4">
+      <div className="bg-slate-900 border-b border-slate-800 p-4">
         <div className="font-semibold text-white">{phoneNumber}</div>
       </div>
 

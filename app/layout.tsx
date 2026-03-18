@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.className} bg-dark-bg text-gray-100`}>
+      <body className={`${inter.className} bg-slate-950 text-gray-100`}>
         {children}
       </body>
     </html>

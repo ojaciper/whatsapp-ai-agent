@@ -23,7 +23,7 @@ export default function Navbar() {
   }
 
   return (
-    <nav className="bg-dark-surface border-b border-dark-border p-4 flex justify-between items-center">
+    <nav className="bg-slate-900 border-b border-slate-800 p-4 flex justify-between items-center">
       <div>
         <h1 className="text-2xl font-bold text-white">WhatsApp Dashboard</h1>
       </div>

@@ -19,7 +19,7 @@ export default function Home() {
   }, [router])
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-dark-bg">
+    <div className="flex items-center justify-center min-h-screen bg-slate-950">
       <p className="text-gray-400">Loading...</p>
     </div>
   )

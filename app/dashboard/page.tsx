@@ -39,18 +39,18 @@ export default function DashboardPage() {
 
   if (!authenticated) {
     return (
-      <div className="flex items-center justify-center min-h-screen bg-dark-bg">
+      <div className="flex items-center justify-center min-h-screen bg-slate-950">
         <p className="text-gray-400">Loading...</p>
       </div>
     )
   }
 
   return (
-    <div className="flex flex-col h-screen bg-dark-bg">
+    <div className="flex flex-col h-screen bg-slate-950">
       <Navbar />
       <div className="flex flex-1 overflow-hidden">
         {/* Sidebar */}
-        <div className="w-80 bg-dark-surface border-r border-dark-border">
+        <div className="w-80 bg-slate-900 border-r border-slate-800">
           <ConversationList
             onSelectConversation={(conversationId, phoneNumber) => {
               setSelectedConversationId(conversationId)

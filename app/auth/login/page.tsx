@@ -42,8 +42,8 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-dark-bg">
-      <div className="w-full max-w-md bg-dark-surface border border-dark-border rounded-lg p-8 shadow-lg">
+    <div className="flex items-center justify-center min-h-screen bg-slate-950">
+      <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-lg p-8 shadow-lg">
         <h1 className="text-3xl font-bold text-white mb-6">Login</h1>
 
         {error && (
@@ -62,7 +62,7 @@ export default function LoginPage() {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="w-full px-4 py-2 bg-dark-bg border border-dark-border rounded text-white focus:outline-none focus:border-blue-500 transition"
+              className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded text-white focus:outline-none focus:border-blue-500 transition"
               placeholder="you@example.com"
             />
           </div>
@@ -76,7 +76,7 @@ export default function LoginPage() {
               required
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="w-full px-4 py-2 bg-dark-bg border border-dark-border rounded text-white focus:outline-none focus:border-blue-500 transition"
+              className="w-full px-4 py-2 bg-slate-950 border border-slate-800 rounded text-white focus:outline-none focus:border-blue-500 transition"
               placeholder="••••••••"
             />
           </div>
