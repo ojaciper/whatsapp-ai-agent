@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html {
+  @apply scroll-smooth;
+}
+
+body {
+  @apply bg-dark-bg text-gray-100;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  @apply w-2 h-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-600 rounded hover:bg-gray-500;
+}
+
+/* Message bubbles */
+.message-bubble {
+  @apply rounded-lg p-3 max-w-xs break-words;
+}
+
+.message-user {
+  @apply bg-blue-600 text-white;
+}
+
+.message-assistant {
+  @apply bg-dark-surface border border-dark-border text-gray-100;
+}
